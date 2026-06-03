@@ -1,5 +1,6 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <h1>Jquery 2</h1>
     <p>If you click hide, I will disappear. Don't forget to click show though!</p>
@@ -14,5 +16,176 @@
     <button id="hide">Hide</button>
     <button id="show">Show</button>
     <script src="script.js"></script>
+
+    <h2>Demonstrating Fading</h2>
+
+    <button id="btn1">Click to fade In</button> <br> <br>
+    <button id="btn2">Click to fade Out</button> <br> <br>
+
+    <div id="div1" style="width: 80px; height: 80px; background-color:antiquewhite; display: none;"></div> <br>
+    <div id="div2" style="width: 80px; height: 80px; background-color:rgb(198, 135, 53); display: none;"></div> <br>
+    <div id="div3" style="width: 80px; height: 80px; background-color:rgb(139, 133, 125);display: none;"></div> <br>
+
+    <p id="flip">Nooo I'll slide down</p>
+
+</body>
+
+</html> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Assignment 2</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+
+        #box{
+            width: 250px;
+            padding: 20px;
+            background-color: lightblue;
+            border: 1px solid black;
+            margin-top: 10px;
+        }
+
+        #switchImage{
+            width: 250px;
+            height: 200px;
+            cursor: pointer;
+        }
+
+        #result{
+            border: 1px solid black;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+    </style>
+</head>
+<body> 
+
+    <h1>jQuery Assignment</h1>
+
+    <hr>
+
+    <!-- Question 1 -->
+
+    <h2>Question 1: Effects</h2>
+
+    <button id="hideBtn">Hide</button>
+    <button id="showBtn">Show</button>
+
+    <button id="fadeOutBtn">Fade Out</button>
+    <button id="fadeInBtn">Fade In</button>
+
+    <button id="slideUpBtn">Slide Up</button>
+    <button id="slideDownBtn">Slide Down</button>
+
+    <button id="slideToggleBtn">Slide Toggle</button>
+
+    <button id="fadeToggleBtn">Fade Toggle</button>
+
+    <button id="fadeToBtn">Fade To 30%</button>
+
+    <div id="box">
+        Hello! I am a box used to demonstrate jQuery effects.
+    </div>
+
+    <hr>
+
+    <!-- Question 2 -->
+
+    <h2>Question 2: Disable Button After Click</h2>
+
+    <button id="disableBtn">
+        Click Me Once
+    </button>
+
+    <hr>
+
+    <!-- Question 3 -->
+
+    <h2>Question 3: Image Switch</h2>
+
+    <img
+        id="switchImage"
+        src="https://picsum.photos/id/237/250/200"
+        alt="image">
+
+    <p>Click the image to switch it.</p>
+
+    <hr>
+
+    <!-- Question 4 -->
+
+    <h2>Question 4: Display Form Values</h2>
+
+    <form id="studentForm">
+
+        <label>Name:</label>
+        <input type="text" id="name">
+
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" id="age">
+
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio"
+               name="gender"
+               value="Male">
+
+        Male
+
+        <input type="radio"
+               name="gender"
+               value="Female">
+
+        Female
+
+        <br><br>
+
+        <label>Hobbies:</label>
+
+        <input type="checkbox"
+               name="hobby"
+               value="Reading">
+
+        Reading
+
+        <input type="checkbox"
+               name="hobby"
+               value="Sports">
+
+        Sports
+
+        <input type="checkbox"
+               name="hobby"
+               value="Coding">
+
+        Coding
+
+        <br><br>
+
+        <button type="button"
+                id="submitBtn">
+
+            Submit
+
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
+
